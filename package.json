@@ -1,0 +1,21 @@
+{
+  "name": "tr-breakout",
+  "version": "1.0.0",
+  "description": "Joc de Breakout en català amb Phaser",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx http-server . -p 8000 -o",
+    "dev": "npx http-server . -p 8000 -o"
+  },
+  "keywords": [
+    "phaser",
+    "breakout",
+    "game",
+    "català"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}
